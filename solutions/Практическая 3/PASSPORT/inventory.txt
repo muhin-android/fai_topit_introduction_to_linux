@@ -1,0 +1,261 @@
+# Системный паспорт
+
+Дата формирования: Ср 16 дек 2026 04:38:20 MSK
+Режим запуска: root
+
+## Информация о хосте
+
+Ср 16 дек 2026 04:38:19 MSK
+debian-pc
+
+## Информация о пользователе
+
+root
+rr       sshd pts/1   2026-12-16 04:18 (10.0.2.2)
+rr       sshd pts/2   2026-12-16 03:53 (10.0.2.2)
+rr       sshd         2026-12-16 03:46 (10.0.2.2)
+root     seat0        2026-12-16 00:50
+root     tty2         2026-12-16 00:50
+root     seat0        2026-12-15 22:04
+root     tty1         2026-12-15 22:04
+
+## Информация о каталоге
+
+/home/rr/labs/lab_03
+итого 100
+drwxrwxr-x 3 rr   rr    4096 дек 16 04:37 .
+drwxrwxr-x 5 rr   rr    4096 дек 16 04:04 ..
+drwxr-xr-x 3 root root  4096 дек 16 04:37 PASSPORT
+-rw-rw-r-- 1 rr   rr      19 дек 16 01:48 pr3-test.txt
+-rw-rw-r-- 1 rr   rr   31204 дек 16 04:24 report.md
+-rwxrwxr-x 1 rr   rr     827 дек 16 02:05 script31
+-rw-rw-r-- 1 rr   rr     117 дек 16 04:10 script32
+-rw-rw-r-- 1 rr   rr   29315 дек 16 04:38 script32.log
+-rwx--x--x 1 rr   rr    8131 дек 16 04:32 script_passport.sh
+
+## Информация о ядре Linux
+
+Linux 6.12.107+deb13-amd64 x86_64 GNU/Linux
+
+## Информация об операционной системе
+
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+VERSION="13 (trixie)"
+
+## Информация о процессоре и кэшах
+
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  1
+On-line CPU(s) list:                     0
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 7 H 255 w/ Radeon 780M Graphics
+CPU family:                              25
+Model:                                   117
+Thread(s) per core:                      1
+Core(s) per socket:                      1
+Socket(s):                               1
+Stepping:                                2
+BogoMIPS:                                7585,87
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cr8_legacy abm sse4a misalignsse 3dnowprefetch vmmcall fsgsbase bmi1 avx2 bmi2 invpcid rdseed adx clflushopt sha_ni arat
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               32 KiB (1 instance)
+L1i cache:                               32 KiB (1 instance)
+L2 cache:                                1 MiB (1 instance)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
+Vulnerability Spec store bypass:         Not affected
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Vulnerable: Clear CPU buffers attempted, no microcode
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+
+## Информация об оперативной памяти
+
+MemTotal:        2021296 kB
+
+## Информация о материнской плате
+
+# dmidecode 3.6
+Getting SMBIOS data from sysfs.
+SMBIOS 2.5 present.
+
+Handle 0x0008, DMI type 2, 15 bytes
+Base Board Information
+	Manufacturer: Oracle Corporation
+	Product Name: VirtualBox
+	Version: 1.2
+	Serial Number: 0
+	Asset Tag: Not Specified
+	Features:
+		Board is a hosting board
+	Location In Chassis: Not Specified
+	Chassis Handle: 0x0003
+	Type: Motherboard
+	Contained Object Handles: 0
+
+
+## Информация о BIOS
+
+# dmidecode 3.6
+Getting SMBIOS data from sysfs.
+SMBIOS 2.5 present.
+
+Handle 0x0000, DMI type 0, 24 bytes
+BIOS Information
+	Vendor: innotek GmbH
+	Version: VirtualBox
+	Release Date: 12/01/2006
+	Address: 0xE0000
+	Runtime Size: 128 kB
+	ROM Size: 128 kB
+	Characteristics:
+		ISA is supported
+		PCI is supported
+		Boot from CD is supported
+		Selectable boot is supported
+		8042 keyboard services are supported (int 9h)
+		CGA/mono video services are supported (int 10h)
+		ACPI is supported
+		Targeted content distribution is supported
+	BIOS Revision: 0.1
+	Firmware Revision: 0.1
+
+
+## Информация об устройствах PCI
+
+00:00.0 Host bridge [0600]: Intel Corporation 440FX - 82441FX PMC [Natoma] [8086:1237] (rev 02)
+00:01.0 ISA bridge [0601]: Intel Corporation 82371SB PIIX3 ISA [Natoma/Triton II] [8086:7000]
+00:01.1 IDE interface [0101]: Intel Corporation 82371AB/EB/MB PIIX4 IDE [8086:7111] (rev 01)
+00:02.0 VGA compatible controller [0300]: VMware SVGA II Adapter [15ad:0405]
+00:03.0 Ethernet controller [0200]: Intel Corporation 82540EM Gigabit Ethernet Controller [8086:100e] (rev 02)
+00:04.0 System peripheral [0880]: InnoTek Systemberatung GmbH VirtualBox Guest Service [80ee:cafe]
+00:05.0 Multimedia audio controller [0401]: Intel Corporation 82801AA AC'97 Audio Controller [8086:2415] (rev 01)
+00:06.0 USB controller [0c03]: Apple Inc. KeyLargo/Intrepid USB [106b:003f]
+00:07.0 Bridge [0680]: Intel Corporation 82371AB/EB/MB PIIX4 ACPI [8086:7113] (rev 08)
+00:0b.0 USB controller [0c03]: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB2 EHCI Controller [8086:265c]
+00:0d.0 SATA controller [0106]: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] [8086:2829] (rev 02)
+
+## Пользователи
+
+Пользователь: root
+UID: 0
+Группы: root
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: nobody
+UID: 65534
+Группы: nogroup
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: myuser
+UID: 1000
+Группы: myuser cdrom floppy audio dip video plugdev users netdev bluetooth
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: rr
+UID: 1001
+Группы: rr sudo users
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: aam-1
+UID: 1002
+Группы: aam-1 users
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: u1
+UID: 1003
+Группы: u1 users project
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: u2
+UID: 1004
+Группы: u2 users project
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: u3
+UID: 1005
+Группы: u3 users project
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: u4
+UID: 1006
+Группы: u4 users sec2read
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+Пользователь: u5
+UID: 1007
+Группы: u5 users sec2read
+Последний вход: нет данных
+Последняя смена пароля: нет данных
+
+
+## Параметры sshd
+
+Эффективные параметры sshd:
+port 22
+logingracetime 120
+maxauthtries 6
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+
+Строки конфигурации, явно содержащие эти параметры:
+/etc/ssh/sshd_config:1:PermitRootLogin no
+/etc/ssh/sshd_config:2:PasswordAuthentication no
+/etc/ssh/sshd_config:6:PubkeyAuthentication yes
+/etc/ssh/sshd_config.d/00-pr3-lab.conf:1:PermitRootLogin yes
+/etc/ssh/sshd_config.d/00-pr3-lab.conf:2:MaxAuthTries 2
+/etc/ssh/sshd_config.d/00-pr3-lab.conf:3:LoginGraceTime 30
+
+## Топ-5 процессов по памяти
+
+    PID    PPID USER     %MEM CMD
+  13894   12531 rr       10.7 /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node --dns-result-order=ipv4first /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+  12531   12527 rr        8.3 /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-0acd7898-f2b9-408e-9581-bc71e641f702
+  12570   12531 rr        8.1 /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/out/bootstrap-fork --type=agentHost --logsPath /home/rr/.vscode-server/data/logs/20261216T033534 --user-data-dir /home/rr/.vscode-server/data --telemetry-level all
+  12620   12570 rr        5.1 /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node_modules/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-login
+  13988   13894 rr        4.4 /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node /home/rr/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=13894
+
+## Подозрительные учётные записи
+
+Пользователи с пустым полем пароля в /etc/shadow:
+
+Пользователи с UID 0, кроме root:
+
+## Файлы с SUID
+
+-rwsr-xr-x root root /usr/bin/gpasswd
+-rwsr-xr-x root root /usr/bin/sudo
+-rwsr-xr-x root root /usr/bin/passwd
+-rwsr-xr-x root root /usr/bin/newgrp
+-rwsr-xr-x root root /usr/bin/chfn
+-rwsr-xr-x root root /usr/bin/mount
+-rwsr-xr-x root root /usr/bin/chsh
+-rwsr-xr-x root root /usr/bin/umount
+-rwsr-xr-x root root /usr/bin/su
